@@ -1,0 +1,13 @@
+# 雪鲸冬装 6.5 — SHA-256 checksums
+# 分卷校验 + 合并后整包校验
+adc7d232c3280299d044a2f2a9d1c812291c7b998f9694f31d22ca01c20c328b  snowfin-dsh-pet-winter.zip.001
+d1979ffb37c2ec6740a70bea20649e9b4d1dc8d3b632105e446081bca1ada419  snowfin-dsh-pet-winter.zip.002
+948988cfee6c87f454a09def8e49dfabbc041a12aebd3f8ef02bd182660458c8  snowfin-dsh-pet-winter.zip.003
+e47374620e811c04765dcfe2a77dc506224e487333d12e4b9ee34b97eb239d93  snowfin-dsh-pet-winter.zip.004
+19ef03bcf410904ff6bd64ee6a566bc7293a61e61d941ddb8047fd183e5c81c1  snowfin-dsh-pet-winter.zip.005
+10dbcba994b333a21c6ad9c5660ee85a1c3f03fdcd6809b7175f20adcf7f248c  snowfin-lysmor-winter.zip.001
+57127575f697c1b32fd0b3035eebade24cd483f8cccd04513ba78ea4cd5f8218  snowfin-lysmor-winter.zip.002
+f1652cd4dbd9923a90ef16a90d8b8be88de4879c4bec7aa2813c17770225c092  snowfin-lysmor-winter.zip.003
+78c51317a8ba81f0e57bf0d88bd9a180d8be25bd6195528c4cbf0d0830ec52b8  snowfin-lysmor-winter.zip.004
+28c013f0ec00a4531656d5c994c3837f42d751e3dbc16abe4195f4f4c441d2c3  雪鲸-dsh-pet整套冬装.zip
+e229cce853c551d9568e60c5724e060e66b861a5d9a49eb1aecf051dbd885f7c  雪鲸-Lysmor双素材包.zip

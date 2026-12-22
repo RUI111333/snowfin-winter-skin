@@ -6,14 +6,18 @@
 
 ## 下载
 
-两个压缩包作为 GitHub Releases 附件发布：[**v6.5 下载页**](https://github.com/RUI111333/snowfin-winter-skin/releases/tag/v6.5)。
+两个压缩包已切成 9 个分卷，全部作为 GitHub Releases 附件发布：[**v6.5 下载页**](https://github.com/RUI111333/snowfin-winter-skin/releases/tag/v6.5)。
 
-| 素材包 | 用途 | 大小 | SHA-256 |
+| 素材包（合并后） | Releases 分卷附件 | 合并后大小 | 合并后 SHA-256 |
 | --- | --- | ---: | --- |
-| [雪鲸-dsh-pet整套冬装.zip](https://github.com/RUI111333/snowfin-winter-skin/releases/download/v6.5/%E9%9B%AA%E9%B2%B8-dsh-pet%E6%95%B4%E5%A5%97%E5%86%AC%E8%A3%85.zip) | dsh-pet 透明动画换肤（115 段动作） | 801.9 MiB | `28C013F0EC00A4531656D5C994C3837F42D751E3DBC16ABE4195F4F4C441D2C3` |
-| [雪鲸-Lysmor双素材包.zip](https://github.com/RUI111333/snowfin-winter-skin/releases/download/v6.5/%E9%9B%AA%E9%B2%B8-Lysmor%E5%8F%8C%E7%B4%A0%E6%9D%90%E5%8C%85.zip) | Lysmor 视频通话（Live2D）＋桌宠形象 | 572.9 MiB | `E229CCE853C551D9568E60C5724E060E66B861A5D9A49EB1AECF051DBD885F7C` |
+| 雪鲸-dsh-pet整套冬装.zip | `snowfin-dsh-pet-winter.zip.001` – `.005`（5 卷） | 801.9 MiB | `28C013F0EC00A4531656D5C994C3837F42D751E3DBC16ABE4195F4F4C441D2C3` |
+| 雪鲸-Lysmor双素材包.zip | `snowfin-lysmor-winter.zip.001` – `.004`（4 卷） | 572.9 MiB | `E229CCE853C551D9568E60C5724E060E66B861A5D9A49EB1AECF051DBD885F7C` |
 
-下载后请校验，例如：
+**合并方法**：把同一个包的全部分卷下载到同一个文件夹，然后双击 [合并分卷.cmd](合并分卷.cmd)（或运行 [merge-parts.ps1](merge-parts.ps1)）。脚本按序号合并并用 SHA-256 校验，成功后得到原始文件名 `雪鲸-dsh-pet整套冬装.zip` / `雪鲸-Lysmor双素材包.zip`。逐卷校验值见 [SHA256SUMS.txt](SHA256SUMS.txt)。
+
+> 分卷原因：从本机到 GitHub 的上传连接约 5 分钟会被断开，所以按 150–170 MB 分卷上传。合并后的 zip 与原始文件逐字节一致（SHA-256 见上表）。
+
+合并后可再核对：
 
 ```powershell
 certutil -hashfile .\雪鲸-dsh-pet整套冬装.zip SHA256
